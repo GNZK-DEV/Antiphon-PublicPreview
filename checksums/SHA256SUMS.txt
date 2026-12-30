@@ -1,0 +1,5 @@
+4833222759858cd641d31d6f00c0a0371cdb7907f0ffc19a29ce726b8b1327fe  Antiphon-PublicPreview-0.1.0-preview-x64-Setup.exe
+b96c865bb846024a9858574e5c4b0e42ee37d5ea42aa40312beef26d1815273b  Antiphon_Public_Preview_Promo_1080p.mp4
+dfdfe807652ed707253ffdb6299daa10927fa3d17c6690ca8c4794c9c829938d  Antiphon-Host-0.1.0-dev-linux-x64.tar.gz
+4f5d0cb91daf7fb6085b4ade2ec027a6cab385069bb33c130e26de05cf50b364  Antiphon-Host-0.1.0-dev-linux-arm64.tar.gz
+3c76f8fa21a9991d4ea863f878b95752332c1968b5d8645b1bee2f09810a033e  docs/Antiphon_Public_Preview_User_Manual.pdf
